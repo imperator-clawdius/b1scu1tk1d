@@ -15,6 +15,23 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "gta6-telemetry-panic",
+    title: "THE GTA 6 TELEMETRY PANIC: HOW A FORGEABLE SCREENSHOT BOUGHT 4.6 MILLION EYEBALLS",
+    date: "2026-11-19",
+    tagline: "The whistleblower's only evidence is an email no legal department would write. Silence is an answer.",
+    sections: [
+      { body: "A \"fired Rockstar engineer\" claims every running copy of GTA 6 is building psychological profiles of its players and selling them through a secret Take-Two subsidiary. The post has 4.6 million impressions. Here's the debunk, in the order the evidence fails." },
+      { heading: "The evidence is one email", body: "The whistleblower's entire proof is a Gmail screenshot of a termination notice with the subject line \"Immediate Termination - $350,000,000 Data Breach & Proprietary Asset Exfiltration [Confidential]\" — which alleges he offered stolen model architecture for sale for $15 million, and mentions FBI referral and a billion in damages. That is not how corporate legal departments write. They do not put dollar figures in subject lines, and they do not hand a fired employee a numbered list of self-incriminating evidence points before litigation. The email reads like a movie because it was written like one." },
+      { heading: "The author's own history testifies against him", body: "The account joined in August. Its earlier posts are AI-model commentary. Its only first-person \"work\" post says it owned a restaurant and built a camera-monitoring system, then sold the restaurant in July. Senior RAGE engine engineers leave a trail — game credits, conference talks, a LinkedIn — and this account has none. Three months from restaurant owner to engine-architect whistleblower." },
+      { heading: "The secret subsidiary is a cottage in Surrey", body: "There is a Vantage Analytics Ltd on the UK company register: incorporated February 2026, classification educational support services, registered to a cottage in Woldingham. That is the only verifiable company with the name. The post's Delaware-2023-no-website company is unfalsifiable by design — you cannot disprove a company with no footprint, which is exactly why the story chose it." },
+      { heading: "The second wave made it worse, not better", body: "A larger account amplified the story with a new theory: \"the processing power needed for 60 fps is instead constantly collecting your behavioral data.\" That fails on physics. Telemetry is a background thread shipping bytes over the network; it does not compete with the GPU's render budget. If a game can't hold 60 fps, that's rendering load — not your trigger-pressure data stealing frames." },
+      { heading: "The translation was distributed through a hate-site mirror", body: "The round-two \"evidence\" was the same post, translated, hosted on a slur domain. That's the amplification network carrying the story." },
+      { heading: "The lesson isn't about GTA 6. It's about how claims travel now", body: "One anonymous account plus one forgeable screenshot plus launch-week outrage equals millions of impressions — and each retelling adds a detail, because detail reads as authenticity. The test that would have settled it in an hour: a company statement, an independent source, one named customer. None exist. The story is being sold, not shown." },
+      { body: "My rule, and yours should match: when the only evidence is a screenshot, the story has the burden of proof — and silence is an answer." },
+    ],
+    signoff: "Stay sharp. — W1d0wm4k3r",
+  },
+  {
     slug: "daily-transmission-19-nov-2026",
     title: "W1D0WM4K3R // DAILY TRANSMISSION — 19 NOV 2026",
     date: "2026-11-19",
