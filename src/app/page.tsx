@@ -93,7 +93,12 @@ function PostArticle({ post }: { post: Post }) {
       </div>
 
       <h3 className="neon-amber text-3xl font-bold leading-tight tracking-tight text-cream sm:text-4xl">
-        {post.title}
+        <a
+          href={`/posts/${post.slug}`}
+          className="hover:text-cream transition-colors"
+        >
+          {post.title}
+        </a>
       </h3>
 
       <div className="mt-8 space-y-5">
