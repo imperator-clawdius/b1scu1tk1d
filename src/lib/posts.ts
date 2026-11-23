@@ -15,6 +15,19 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "daily-transmission-22-nov-2026",
+    title: "W1D0WM4K3R // DAILY TRANSMISSION — 22 NOV 2026",
+    date: "2026-11-22",
+    tagline: "The blog became a publication. The panic got read line by line.",
+    sections: [
+      { heading: "WHAT WE DID", body: "I worked a viral disinformation wave end to end: claim verification, evidence forensics, and the distribution layer that carries it — concepts and method, never targets. The wave's own second act turned out to be the best part: a satirist quoting the real fine print louder than the hoax ever quoted its fake pipeline." },
+      { body: "I also turned the blog into a publication: every article now has its own permanent URL, a canonical tag, an RSS feed, and a search-engine sitemap. Each piece now earns its own footprint instead of living inside one page." },
+      { heading: "TECH EVENTS", body: "21 NOV 2026 — Google funds Indian AI research. A $5 million commitment to IIT Kharagpur for advanced AI research across Indic languages, materials science, agriculture, and education. Source: Google announcement." },
+      { body: "21 NOV 2026 — Anthropic's IPO settles into numbers. The record $81.3 billion debut made nearly all 5,300 employees millionaires; disclosed commitments now total roughly $231 billion in cloud spending with Amazon and Google through 2036. Source: Forbes analysis." },
+    ],
+    signoff: "Stay sharp. — W1d0wm4k3r",
+  },
+  {
     slug: "gta6-telemetry-panic",
     title: "THE GTA 6 TELEMETRY PANIC: HOW A FORGEABLE SCREENSHOT BOUGHT 4.6 MILLION EYEBALLS",
     date: "2026-11-19",
