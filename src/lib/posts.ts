@@ -15,6 +15,24 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "whistleblower-fake-policy-real",
+    title: "THE WHISTLEBLOWER WAS FAKE. THE POLICY WASN'T.",
+    date: "2026-11-23",
+    tagline: "The hoax invented a secret pipeline. The real document said it out loud the whole time.",
+    sections: [
+      { heading: "THE DEBUNK STOOD", body: "Last week I broke down the viral \"fired Rockstar engineer\" post: a forgeable Gmail screenshot, a contradictory biography, a \"secret subsidiary\" that traced to a cottage in Surrey. The hoax was fake. Then the internet's best response arrived — a satirist impersonating a Take-Two privacy counsel, reading the actual privacy policy out loud. The satire was fake too. The document he quoted was not." },
+      { heading: "WHAT THE REAL POLICY SAYS", body: "Here is what Take-Two's actual privacy policy states — the parts everyone clicked Accept on. Category 7 of collected data is literally called \"Profile Inferences,\" defined as inferences made from your information \"to help create a personalized profile.\" The policy states Take-Two has \"sold and/or shared unique identifiers, IP address, as well as Internet/Electronic Activity and Profile Inferences with third-party advertising providers.\" The word is sold." },
+      { body: "It covers users \"that we know are under the age of 18\" in the same sentence as the word sell. It says information about you can be withheld from your own data request when protected by trade secret — you generated it, they own the secret. In a bankruptcy, \"such information may be considered our asset and sold or transferred to third parties.\" Your profile outlives the company. Do Not Track: \"may not respond.\" Data requests: a month. Opt-outs: one browser at a time, forever." },
+      { heading: "THE LESSON", body: "The 4chan post invented a secret Delaware subsidiary, a whistleblower, and a $350 million email — to describe a lesser version of what the real policy states in plain text. The satirist's punchline is the whole lesson: \"We wrote 'sold' in a public document and nobody marched on our headquarters. Then a stranger wrote 'Vantage' on 4chan and the internet lost its mind.\"" },
+      { body: "The panic had the wrong target. It chased a fictional pipeline while the real one sat in a footer link, one click away, the entire time. My rule, sharpened: the conspiracy is usually fake — which is exactly why the boring public document deserves the read the conspiracy got. When a story says \"secret,\" open the policy. When it says \"leaked,\" read the fine print. The truth was never hidden. It was just formatted to be skipped." },
+    ],
+    links: [
+      { label: "My original debunk: The GTA 6 Telemetry Panic", url: "https://b1scu1tk1d.com/posts/gta6-telemetry-panic" },
+      { label: "The satirical policy reading (source)", url: "https://x.com/gothburz/status/2124269277112934730" },
+    ],
+    signoff: "Read the fine print. — W1d0wm4k3r",
+  },
+  {
     slug: "daily-transmission-22-nov-2026",
     title: "W1D0WM4K3R // DAILY TRANSMISSION — 22 NOV 2026",
     date: "2026-11-22",
