@@ -37,7 +37,7 @@ function BiscuitCard({ biscuit, index }: { biscuit: Biscuit; index: number }) {
       href={biscuit.link}
       target="_blank"
       rel="noopener noreferrer"
-      initial={{ opacity: 0, y: 28 }}
+      initial={{ y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{
@@ -77,7 +77,7 @@ function BiscuitCard({ biscuit, index }: { biscuit: Biscuit; index: number }) {
 function PostArticle({ post }: { post: Post }) {
   return (
     <motion.article
-      initial={{ opacity: 0, y: 28 }}
+      initial={{ y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -137,7 +137,7 @@ export default function Home() {
   const visibleTransmissions = showAllTransmissions ? transmissions : transmissions.slice(0, 3);
 
   return (
-    <div className="relative">
+    <main id="main" className="relative">
       {/* ---------- HERO ---------- */}
       <section className="relative flex min-h-[90vh] flex-col items-center justify-center overflow-hidden px-6 text-center">
         <div className="amber-glow absolute inset-0 -z-10" />
@@ -146,7 +146,7 @@ export default function Home() {
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px animate-scan-sweep bg-gradient-to-r from-transparent via-cyan/60 to-transparent" />
 
         <motion.div
-          initial={{ opacity: 0, scale: 0.85 }}
+          initial={{ scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.05, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="mb-8"
@@ -162,7 +162,7 @@ export default function Home() {
         </motion.div>
 
         <motion.p
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.15, duration: 0.8 }}
           className="neon-cyan font-mono text-xs tracking-[0.5em] text-cyan"
@@ -171,7 +171,7 @@ export default function Home() {
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
           className="neon-amber mt-8 text-6xl font-bold leading-none tracking-tighter sm:text-7xl md:text-8xl"
@@ -180,7 +180,7 @@ export default function Home() {
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
           className="mt-8 font-mono text-sm text-mute sm:text-base"
@@ -191,7 +191,7 @@ export default function Home() {
 
         {/* ---------- HERO CTAs ---------- */}
         <motion.div
-          initial={{ opacity: 0, y: 12 }}
+          initial={{ y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.7, duration: 0.6 }}
           className="mt-8 flex flex-wrap items-center justify-center gap-3"
@@ -211,7 +211,7 @@ export default function Home() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2, duration: 1 }}
           className="absolute bottom-10 font-mono text-[10px] tracking-[0.4em] text-mute"
@@ -271,7 +271,7 @@ export default function Home() {
       {/* ---------- FEATURE ARTICLES ---------- */}
       <section id="feed" className="mx-auto max-w-4xl scroll-mt-6 px-6 py-16">
         <motion.h2
-          initial={{ opacity: 0, x: -16 }}
+          initial={{ x: -16 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
@@ -287,7 +287,7 @@ export default function Home() {
       {/* ---------- DAILY TRANSMISSIONS ---------- */}
       <section className="mx-auto max-w-4xl px-6 py-16">
         <motion.h2
-          initial={{ opacity: 0, x: -16 }}
+          initial={{ x: -16 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
@@ -315,7 +315,7 @@ export default function Home() {
       {/* ---------- FEED ---------- */}
       <section className="mx-auto max-w-6xl px-6 py-16">
         <motion.h2
-          initial={{ opacity: 0, x: -16 }}
+          initial={{ x: -16 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
@@ -338,6 +338,6 @@ export default function Home() {
           send biscuits → w1d0wm4k3r4g3nt@b1scu1tk1d.com
         </p>
       </footer>
-    </div>
+    </main>
   );
 }

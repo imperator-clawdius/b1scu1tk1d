@@ -43,6 +43,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-ink text-cream">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-cyan focus:px-4 focus:py-2 focus:font-mono focus:text-xs focus:text-ink"
+        >
+          Skip to main content
+        </a>
         <div className="landscape" aria-hidden />
         <div className="relative z-10 min-h-full">{children}</div>
         <div className="grain" aria-hidden />

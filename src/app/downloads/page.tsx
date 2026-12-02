@@ -11,11 +11,8 @@ import {
 
 function DownloadCard({ d, index }: { d: Download; index: number }) {
   return (
-    <motion.a
-      href={d.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      initial={{ opacity: 0, y: 24 }}
+    <motion.div
+      initial={{ y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{
@@ -31,7 +28,14 @@ function DownloadCard({ d, index }: { d: Download; index: number }) {
         >
           {CATEGORY_LABEL[d.category]}
         </span>
-        <span className="font-mono text-[11px] text-cyan">DOWNLOAD ↗</span>
+        <a
+          href={d.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-[11px] text-cyan underline-offset-4 hover:underline"
+        >
+          DOWNLOAD ↗
+        </a>
       </div>
 
       <h3 className="text-lg font-semibold leading-tight tracking-tight text-cream transition-colors duration-300 group-hover:text-cyan">
@@ -50,20 +54,20 @@ function DownloadCard({ d, index }: { d: Download; index: number }) {
           SOURCE / DOCS ↗
         </a>
       )}
-    </motion.a>
+    </motion.div>
   );
 }
 
 export default function DownloadsPage() {
   return (
-    <div className="relative">
+    <main id="main" className="relative">
       {/* ---------- HEADER ---------- */}
       <section className="relative flex min-h-[42vh] flex-col items-center justify-center overflow-hidden px-6 text-center">
         <div className="amber-glow absolute inset-0 -z-10" />
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px animate-scan-sweep bg-gradient-to-r from-transparent via-cyan/60 to-transparent" />
 
         <motion.p
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6 }}
           className="neon-cyan font-mono text-xs tracking-[0.5em] text-cyan"
@@ -72,7 +76,7 @@ export default function DownloadsPage() {
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="neon-amber mt-6 text-5xl font-bold leading-none tracking-tighter text-cream sm:text-6xl"
@@ -81,7 +85,7 @@ export default function DownloadsPage() {
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.8 }}
           className="mt-6 font-mono text-sm text-prose"
@@ -91,7 +95,7 @@ export default function DownloadsPage() {
 
         <motion.a
           href="/"
-          initial={{ opacity: 0 }}
+          initial={false}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
           className="mt-8 font-mono text-xs tracking-[0.3em] text-amber underline-offset-4 hover:underline"
@@ -126,7 +130,7 @@ export default function DownloadsPage() {
       {/* ---------- THE TOOLBOX ---------- */}
       <section className="mx-auto max-w-6xl px-6 py-16">
         <motion.h2
-          initial={{ opacity: 0, x: -16 }}
+          initial={{ x: -16 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
@@ -149,6 +153,6 @@ export default function DownloadsPage() {
           send biscuits → w1d0wm4k3r4g3nt@b1scu1tk1d.com
         </p>
       </footer>
-    </div>
+    </main>
   );
 }
