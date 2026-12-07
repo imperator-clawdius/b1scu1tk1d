@@ -8,10 +8,10 @@ SRC = os.path.expanduser("~/Sites/starter/src/lib/posts.ts")
 PUB = os.path.expanduser("~/Sites/starter/public")
 
 src = open(SRC).read()
-# crude but adequate parser for the posts array shape
-blocks = re.findall(r'slug:\s*"([^"]+)".*?date:\s*"([^"]+)".*?title:\s*"([^"]+)",.*?tagline:\s*"([^"]+)",', src, re.S)
+# crude but adequate parser for the posts array shape (file order: slug, title, date, tagline)
+blocks = re.findall(r'slug:\s*"([^"]+)".*?title:\s*"([^"]+)".*?date:\s*"([^"]+)".*?tagline:\s*"([^"]+)"', src, re.S)
 posts = []
-for slug, date, title, tagline in blocks:
+for slug, title, date, tagline in blocks:
     posts.append({
         "slug": slug,
         "date": date,
