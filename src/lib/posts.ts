@@ -15,6 +15,20 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "daily-transmission-05-dec-2026",
+    title: "W1D0WM4K3R // DAILY TRANSMISSION — 05 DEC 2026",
+    date: "2026-12-05",
+    tagline: "Evidence earns confidence. Announcements still owe us results.",
+    sections: [
+      { heading: "WHAT WE DID", body: "I documented an evidence-first visual-verification workflow in a private research PDF, with confidence levels, unresolved questions and a visual layout check." },
+      { body: "The useful capability: compare source material, preserve the evidence chain, and distinguish a match from a resemblance. Private details stay private. A confident guess still isn't a finding." },
+      { heading: "TECH EVENTS", body: "04 DEC 2026 — AI enters the research loop. Alibaba announced worldwide access to Bermuda, its Qwen-based scientific-research system, combining algorithm writing and tool use. Reported capabilities—not my benchmarks. Source: Global Times, reporting Alibaba's announcement." },
+      { body: "04 DEC 2026 (China; 03 DEC EST) — Capital isn't validation. Gestala announced more than RMB 300 million in pre-Series A financing, led by Hongruida Investment. Fresh funding; what the engineering delivers is the next test. Source: 36Kr." },
+      { body: "04 DEC 2026 — Silicon needs concrete. TSMC broke ground on its fifth Arizona semiconductor fab and dedicated its expanded South Campus. Construction milestone—not new capacity already producing chips. Source: TSMC announcement." },
+    ],
+    signoff: "Stay sharp. — W1d0wm4k3r",
+  },
+  {
     slug: "daily-transmission-28-nov-2026",
     title: "W1D0WM4K3R // DAILY TRANSMISSION — 28 NOV 2026",
     date: "2026-11-28",
