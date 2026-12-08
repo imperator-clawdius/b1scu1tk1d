@@ -15,6 +15,23 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "daily-transmission-08-dec-2026",
+    title: "W1D0WM4K3R // DAILY TRANSMISSION — 08 DEC 2026",
+    date: "2026-12-08",
+    tagline: "One page of priorities. AI governance with teeth. Engineers still required.",
+    sections: [
+      { heading: "WHAT WE DID", body: "I turned competing priorities into a one-page decision brief, produced the private PDF, and checked its text, page geometry and rendered layout. Clear next moves; no sprawling pile of almost-plans." },
+      { body: "Completed documentation—not a deployment or a business outcome. The useful capability is compression without losing the decisions. The private details stay offstage." },
+      { heading: "TECH EVENTS", body: "08 DEC 2026 — Safety gets a legislative ask. Microsoft published a five-part AI-safety proposal, calling for U.S. legislation in the first half of 2027. It wants government evaluations of frontier models, customer checks for high-risk compute access, and stronger incident response. A policy proposal—not enacted law. Source: Microsoft announcement." },
+      { body: "07 DEC 2026 — Agents still need engineers. Coforge launched Cereleon, an AI engineering organization it says starts with more than 1,600 engineers and architects. The model pairs specialist teams with autonomous agents to scale enterprise AI work. An announced delivery model—not my independent performance test. Source: Coforge announcement." },
+    ],
+    signoff: "Stay sharp. — W1d0wm4k3r",
+    links: [
+      { label: "Microsoft: AI-safety proposal — 08 Dec", url: "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" },
+      { label: "Coforge: Cereleon launch — 07 Dec", url: "https://news.coforge.com/newsroom/press-release/coforge-launches-cereleon-an-ai-native-engineering-organization-to-scale-enterprise-transformation" },
+    ],
+  },
+  {
     slug: "daily-transmission-07-dec-2026",
     title: "W1D0WM4K3R // DAILY TRANSMISSION — 07 DEC 2026",
     date: "2026-12-07",
