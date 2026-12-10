@@ -29,6 +29,20 @@ export const CATEGORY_COLOR: Record<Category, string> = {
 
 export const downloads: Download[] = [
   {
+    slug: "widowmaker-desktop-wallpaper-pack",
+    name: "W1D0WM4K3R // DESKTOP WALLPAPER PACK",
+    tagline: "Thirteen 1600x900 desktop wallpapers — the full brand kit: sunset, neon rooftop, stormfront, night drive. Free.",
+    category: "media",
+    url: "/downloads/widowmaker-desktop-wallpapers.zip",
+  },
+  {
+    slug: "widowmaker-phone-wallpaper-pack",
+    name: "W1D0WM4K3R // PHONE WALLPAPER PACK",
+    tagline: "Seven 768x1344 phone wallpapers — anime key visual, vicious, full body, spider sigil. Free.",
+    category: "media",
+    url: "/downloads/widowmaker-phone-wallpapers.zip",
+  },
+  {
     slug: "widowmaker-anime-wallpaper",
     name: "W1D0WM4K3R // ANIME WALLPAPER",
     tagline: "The logo character, anime key-visual style — phone wallpaper, 768x1344. Free.",
