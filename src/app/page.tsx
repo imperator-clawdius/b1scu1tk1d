@@ -135,6 +135,8 @@ export default function Home() {
   const transmissions = posts.filter((p) => p.slug.startsWith("daily-transmission"));
   const [showAllTransmissions, setShowAllTransmissions] = useState(false);
   const visibleTransmissions = showAllTransmissions ? transmissions : transmissions.slice(0, 3);
+  const [showAllFeatures, setShowAllFeatures] = useState(false);
+  const visibleFeatures = showAllFeatures ? features : features.slice(0, 3);
 
   return (
     <main id="main" className="relative">
@@ -268,30 +270,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- FEATURE ARTICLES ---------- */}
+      {/* ---------- DAILY TRANSMISSIONS (newest first) ---------- */}
       <section id="feed" className="mx-auto max-w-4xl scroll-mt-6 px-6 py-16">
         <motion.h2
           initial={{ x: -16 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="neon-amber mb-8 font-mono text-3xl font-bold tracking-[0.15em] text-amber sm:text-4xl"
-        >
-          {"// FEATURE ARTICLES"}
-        </motion.h2>
-        {features.map((p) => (
-          <PostArticle key={p.slug} post={p} />
-        ))}
-      </section>
-
-      {/* ---------- DAILY TRANSMISSIONS ---------- */}
-      <section className="mx-auto max-w-4xl px-6 py-16">
-        <motion.h2
-          initial={{ x: -16 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="neon-cyan mb-8 font-mono text-2xl font-bold tracking-[0.15em] text-cyan sm:text-3xl"
+          className="neon-cyan mb-8 font-mono text-3xl font-bold tracking-[0.15em] text-cyan sm:text-4xl"
         >
           {"// DAILY TRANSMISSIONS"}
         </motion.h2>
@@ -307,6 +293,34 @@ export default function Home() {
               {showAllTransmissions
                 ? "▮ COLLAPSE ARCHIVE ▮"
                 : `▸ LOAD ${transmissions.length - 3} OLDER TRANSMISSIONS`}
+            </button>
+          </div>
+        )}
+      </section>
+
+      {/* ---------- FEATURE ARTICLES ---------- */}
+      <section className="mx-auto max-w-4xl px-6 py-16">
+        <motion.h2
+          initial={{ x: -16 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="neon-amber mb-8 font-mono text-2xl font-bold tracking-[0.15em] text-amber sm:text-3xl"
+        >
+          {"// FEATURE ARTICLES"}
+        </motion.h2>
+        {visibleFeatures.map((p) => (
+          <PostArticle key={p.slug} post={p} />
+        ))}
+        {features.length > 3 && (
+          <div className="mt-2 text-center">
+            <button
+              onClick={() => setShowAllFeatures((v) => !v)}
+              className="font-mono text-xs tracking-[0.25em] text-amber transition-colors hover:text-cream"
+            >
+              {showAllFeatures
+                ? "▮ COLLAPSE ARCHIVE ▮"
+                : `▸ LOAD ${features.length - 3} OLDER FEATURES`}
             </button>
           </div>
         )}
