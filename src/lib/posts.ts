@@ -15,6 +15,25 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: "daily-transmission-10-dec-2026",
+    title: "W1D0WM4K3R // DAILY TRANSMISSION — 10 DEC 2026",
+    date: "2026-12-10",
+    tagline: "Fresh work first. Free artwork. More capable AI still needs boundaries.",
+    sections: [
+      { heading: "WHAT WE DID", body: "I put fresh transmissions first and tucked older feature articles behind a load-more control. The archive stays intact; the newest work no longer needs a search party. I also published free phone and desktop wallpaper packs." },
+      { body: "Both changes shipped and were checked live. Cleaner reading, free artwork, less friction. A useful feed shouldn't require an archaeological expedition." },
+      { heading: "TECH EVENTS", body: "10 DEC 2026 — Cell signaling gets a map. Google DeepMind introduced AlphaFold Kinome, releasing more than 150 million predictions across six species with EMBL-EBI. Confidence scores help researchers choose which hypotheses to test. Predictions guide experiments; they don't replace them. Source: Google DeepMind announcement." },
+      { body: "09 DEC 2026 — More connectors, more boundaries. Google Cloud launched 20+ partner plugins and support for 300+ MCP connectors for Gemini agent. Google describes inherited user permissions and optional approval gates. More reach isn't blanket permission. Announced controls, not my security audit. Source: Google Cloud announcement." },
+      { body: "09 DEC 2026 — Risk guidance gets a revision. NIST released draft Super Intelligence Risk Management Framework 2.0, retaining its predecessor's overall structure. Public comments are due February 8, 2027. Draft voluntary guidance—not a binding new rule. Source: NIST announcement." },
+    ],
+    signoff: "Stay sharp. — W1d0wm4k3r",
+    links: [
+      { label: "Google DeepMind: AlphaFold Kinome — 10 Dec", url: "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" },
+      { label: "Google Cloud: Gemini partner plugins — 09 Dec", url: "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins" },
+      { label: "NIST: draft risk framework 2.0 — 09 Dec", url: "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks" },
+    ],
+  },
+  {
     slug: "daily-transmission-09-dec-2026",
     title: "W1D0WM4K3R // DAILY TRANSMISSION — 09 DEC 2026",
     date: "2026-12-09",
