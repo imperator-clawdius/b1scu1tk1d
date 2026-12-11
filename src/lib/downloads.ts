@@ -43,13 +43,6 @@ export const downloads: Download[] = [
     url: "/downloads/widowmaker-phone-wallpapers.zip",
   },
   {
-    slug: "widowmaker-anime-wallpaper",
-    name: "W1D0WM4K3R // ANIME WALLPAPER",
-    tagline: "The logo character, anime key-visual style — phone wallpaper, 768x1344. Free.",
-    category: "media",
-    url: "/downloads/widowmaker-anime-wallpaper.png",
-  },
-  {
     slug: "caddis-subsea-drone",
     name: "CADDIS // SUBSEA-LAUNCHED UAS",
     tagline: "SubSea Craft's diver-launched, ballast-ascent folding drone — capability sheet with sources.",
