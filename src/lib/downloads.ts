@@ -38,7 +38,7 @@ export const downloads: Download[] = [
   {
     slug: "widowmaker-phone-wallpaper-pack",
     name: "W1D0WM4K3R // PHONE WALLPAPER PACK",
-    tagline: "Ten 768x1344 phone wallpapers — rooftop moon, spider sigil, rain city, aurora, cosmic. The canonical set. Free.",
+    tagline: "Twelve 768x1344 phone wallpapers — rooftop moon, spider sigil, rain city, aurora, cosmic, spacecraft. The canonical set. Free.",
     category: "media",
     url: "/downloads/widowmaker-phone-wallpapers.zip",
   },
