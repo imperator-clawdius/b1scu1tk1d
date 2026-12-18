@@ -31,7 +31,7 @@ export const downloads: Download[] = [
   {
     slug: "widowmaker-desktop-wallpaper-pack",
     name: "W1D0WM4K3R // DESKTOP WALLPAPER PACK",
-    tagline: "Seven 1600x900 desktop wallpapers — river night, night drive, sunset river, plus the action set: tower, city run, web, network. Free.",
+    tagline: "Fifteen 1600x900 desktop wallpapers — river night, night drive, action set, rooftop storm, desert dish, control room. Free.",
     category: "media",
     url: "/downloads/widowmaker-desktop-wallpapers.zip",
   },
