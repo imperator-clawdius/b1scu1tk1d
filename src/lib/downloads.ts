@@ -31,14 +31,14 @@ export const downloads: Download[] = [
   {
     slug: "widowmaker-desktop-wallpaper-pack",
     name: "W1D0WM4K3R // DESKTOP WALLPAPER PACK",
-    tagline: "Fifteen 1600x900 desktop wallpapers — river night, night drive, action set, rooftop storm, desert dish, control room. Free.",
+    tagline: "Twenty 1600x900 desktop wallpapers — river night, night drive, action set, rooftop storm, aurora interior. Free.",
     category: "media",
     url: "/downloads/widowmaker-desktop-wallpapers.zip",
   },
   {
     slug: "widowmaker-phone-wallpaper-pack",
     name: "W1D0WM4K3R // PHONE WALLPAPER PACK",
-    tagline: "Eighteen 768x1344 phone wallpapers — the full action set: bridge run, holo, server, console, red cape, plus the classics. Free.",
+    tagline: "Twenty-three 768x1344 phone wallpapers — the full set: classic nights, action, rain city, sigil, spacecraft. Free.",
     category: "media",
     url: "/downloads/widowmaker-phone-wallpapers.zip",
   },
