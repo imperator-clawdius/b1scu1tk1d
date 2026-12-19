@@ -43,3 +43,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Ping search engines (Google sitemap + IndexNow)
+        run: |
+          curl -s -o /dev/null "https://www.google.com/ping?sitemap=https://b1scu1tk1d.com/sitemap.xml"
+          curl -s -o /dev/null -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json" \
+            -d '{"host":"b1scu1tk1d.com","key":"widowmaker-indexnow-key-2026-1219","keyLocation":"https://b1scu1tk1d.com/widowmaker-indexnow-key-2026-1219.txt","urlList":["https://b1scu1tk1d.com/sitemap.xml"]}'
